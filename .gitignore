@@ -1,0 +1,59 @@
+# Arquivos temporários e de sistema
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Diretórios de IDE / editor
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+*.cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+
+# Build e dependências
+*.class
+*.jar
+*.war
+*.ear
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dados e logs
+*.log
+*.sqlite
+*.db
+*.db-journal
+*.bak
+*.tmp
+*.swp
+*.orig
+
+# Outros
+coverage/
+.gradle/
+.idea/
+*.zip
+*.tar.gz
+*.rar
